@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+build/
+node_modules/
+cdk.out/
+agentcore/.cli/
+*.zip
+.env
